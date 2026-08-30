@@ -21,7 +21,7 @@ export async function POST() {
   } catch (err) {
     console.error("create-order error:", err);
     return NextResponse.json(
-      { error: "Order create nahi ho paya, dubara try karo" },
+      { error: "Order not created, Try again" },
       { status: 500 }
     );
   }
